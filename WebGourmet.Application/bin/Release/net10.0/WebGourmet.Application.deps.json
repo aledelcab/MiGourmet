@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "WebGourmet.Application/1.0.0": {
+        "dependencies": {
+          "WebGourmet.Domain": "1.0.0"
+        },
+        "runtime": {
+          "WebGourmet.Application.dll": {}
+        }
+      },
+      "WebGourmet.Domain/1.0.0": {
+        "runtime": {
+          "WebGourmet.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WebGourmet.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WebGourmet.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

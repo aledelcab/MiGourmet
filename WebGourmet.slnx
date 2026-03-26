@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WebGourmet.Application/WebGourmet.Application.csproj" />
+  <Project Path="WebGourmet.Domain/WebGourmet.Domain.csproj" />
+  <Project Path="WebGourmet.Infrastructure/WebGourmet.Infrastructure.csproj" />
+  <Project Path="WebGourmet.Web/WebGourmet.Web.csproj" />
+</Solution>

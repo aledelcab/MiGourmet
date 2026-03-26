@@ -1,0 +1,13 @@
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Web
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/appsettings.Development.json
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/appsettings.json
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Web.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Web.deps.json
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Web.runtimeconfig.json
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Web.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Application.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Domain.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Infrastructure.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Application.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Infrastructure.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/publish/WebGourmet.Domain.pdb

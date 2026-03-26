@@ -1,0 +1,15 @@
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/WebGourmet.Application.csproj.AssemblyReference.cache
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/WebGourmet.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/WebGourmet.Application.AssemblyInfoInputs.cache
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/WebGourmet.Application.AssemblyInfo.cs
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/WebGourmet.Application.csproj.CoreCompileInputs.cache
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/bin/Debug/net10.0/WebGourmet.Application.deps.json
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/bin/Debug/net10.0/WebGourmet.Application.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/bin/Debug/net10.0/WebGourmet.Application.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/bin/Debug/net10.0/WebGourmet.Domain.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/bin/Debug/net10.0/WebGourmet.Domain.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/WebGourm.17754061.Up2Date
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/WebGourmet.Application.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/refint/WebGourmet.Application.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/WebGourmet.Application.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Application/obj/Debug/net10.0/ref/WebGourmet.Application.dll

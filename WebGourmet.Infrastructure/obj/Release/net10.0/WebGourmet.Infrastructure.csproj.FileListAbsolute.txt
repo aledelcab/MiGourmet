@@ -1,0 +1,17 @@
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/bin/Release/net10.0/WebGourmet.Infrastructure.deps.json
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/bin/Release/net10.0/WebGourmet.Infrastructure.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/bin/Release/net10.0/WebGourmet.Infrastructure.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/bin/Release/net10.0/WebGourmet.Application.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/bin/Release/net10.0/WebGourmet.Domain.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/bin/Release/net10.0/WebGourmet.Application.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/bin/Release/net10.0/WebGourmet.Domain.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/WebGourmet.Infrastructure.csproj.AssemblyReference.cache
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/WebGourmet.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/WebGourmet.Infrastructure.AssemblyInfoInputs.cache
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/WebGourmet.Infrastructure.AssemblyInfo.cs
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/WebGourmet.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/WebGourm.3E3044C8.Up2Date
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/WebGourmet.Infrastructure.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/refint/WebGourmet.Infrastructure.dll
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/WebGourmet.Infrastructure.pdb
+/Users/alejandroescuderomolina/Workspaces/WebGourmet/WebGourmet.Infrastructure/obj/Release/net10.0/ref/WebGourmet.Infrastructure.dll
